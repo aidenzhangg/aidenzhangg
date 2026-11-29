@@ -24,7 +24,7 @@
 Developing autonomous drone software focused on flight safety, telemetry, and multi-drone coordination.
 
 - **[Multi-Drone Deconfliction · PR #251](https://github.com/UWARG/autonomy-monorepo/pull/251)**  
-  Detects when planned drone routes come within a minimum separation, using sweep-and-prune and exact segment-distance geometry. Python, pytest.
+  Detects when planned drone routes come within a minimum separation, using sweep-and-prune and exact segment-distance geometry.
 
 - **[Behaviour Tree Telemetry · PR #180](https://github.com/UWARG/autonomy-monorepo/pull/180)**  
   Developed MAVLink STATUSTEXT reporting, reducing 29 behaviour-tree messages to one compact status update.
