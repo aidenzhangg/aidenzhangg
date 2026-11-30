@@ -52,7 +52,7 @@ An AI-powered Chrome extension that helps students learn through personalized pr
 
 Built a real-time computer vision system that detects food items and provides nutritional information.
 
-- Achieved **98% mAP50** on 245 labeled images at approximately **13.5 FPS**.
+- Achieved **98% mAP50** on 245 labeled images at approximately **27.5 FPS**.
 - Integrated multi-object detection and text-to-speech accessibility features.
 
 ---
