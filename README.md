@@ -5,7 +5,7 @@
 
 <h3>Hi I'm Aiden</h3>
 
-<p>I'm a 1A Computer Engineering student at the University of Waterloo. I'm interested in building software, firmware, and hardware, from full-stack applications and AI/ML to computer vision, robotics, and embedded systems. </p> 
+<p>I'm a 1A Computer Engineering student at the University of Waterloo. I'm interested in building software, firmware, and hardware, from full-stack applications and AI/ML to computer vision, robotics, and embedded systems. </p>
 
 <p>
   <a href="mailto:a522zhan@uwaterloo.ca">a522zhan@uwaterloo.ca</a>
