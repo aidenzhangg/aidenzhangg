@@ -41,10 +41,10 @@ Developing autonomous drone software focused on flight safety, telemetry, and mu
 
 An AI-powered Chrome extension that helps students learn through personalized practice and focus monitoring.
 
-- Built a full-stack Chrome extension that turns notes and PDFs into 4 question types, flashcards and practice papers, backed by 96 automated tests (60 Node, 36 JUnit), using React, TypeScript, Supabase and a Java Spring Boot backend
-- Kept the AI API key off the client entirely and capped usage at 200 requests per user per day via a Supabase Edge Function
-- Secured all 4 database operations with PostgreSQL row-level security, parameterized SQL and 210,000-iteration PBKDF2 hashing
-- Classified 4 attention states from 478 MediaPipe face landmarks using 0.2 yaw / 0.24 pitch thresholds and blink scores
+- Built a full-stack Chrome extension turning notes/PDFs into 4 question types; 96 tests (60 Node, 36 JUnit), used by 7 users
+- Orchestrated text and vision LLMs with note retrieval, 3-level hints, answer-leak checks, and a 200-request daily user cap
+- Estimated study focus by classifying 4 attention states from 478 MediaPipe landmarks with head pose and blink patterns
+
 
 
 ### [Food Recognition & Nutritional Analysis](https://github.com/aidenzhangg/computer-vision-food-health-checker)
