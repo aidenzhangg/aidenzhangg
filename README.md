@@ -36,6 +36,16 @@ Developing autonomous drone software focused on flight safety, telemetry, and mu
 
 ## Projects
 
+### [Closed-Loop DC Motor Controller](https://github.com/aidenzhangg/pico-motor-pid)
+`C` · `Raspberry Pi Pico 2` · `Pico SDK` · `PWM` · `Python` · `CMake`
+
+Bare-metal C firmware that measures a motor's speed 1,000 times a second and adjusts its power to hold the speed you ask for. Load testing is in progress.
+
+- Built a 1 kHz PI speed controller with encoder interrupts and a 20 kHz PWM output
+- Tuned gains over 19 hardware runs, cutting settling time at 120 RPM from **0.85 s to 0.31 s** with no load
+- Measured the loop with a logic analyzer: **1.65 µs** execution time and about **0.1 µs** jitter with the motor idle
+- More pictures and test results on [my website](https://aidenzhang.vercel.app/#projects/closed-loop-dc-motor-controller)
+
 ### [Recall — AI Study Assistant](https://github.com/aidenzhangg/recall) 
 `React` · `TypeScript` · `Java` · `Spring Boot` · `Supabase` 
 
