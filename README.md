@@ -46,15 +46,6 @@ Bare-metal C firmware that measures a motor's speed 1,000 times a second and adj
 - Measured the loop with a logic analyzer: **1.65 µs** execution time and about **0.1 µs** jitter with the motor idle
 - More pictures and test results on [my website](https://aidenzhang.vercel.app/#projects/closed-loop-dc-motor-controller)
 
-### [IMU Exercise Band](https://github.com/aidenzhangg/IMU-Exercise-Strap)
-`C++` · `Arduino Uno R4` · `I2C` · `React` · `TypeScript` · `Web Serial API`
-
-A wearable band and web app that coach a full exercise session, built by a team of four for the University of Waterloo's CCCARE exercise program.
-
-- Streams joint angle and heart rate to the browser at **20 Hz** from an accelerometer and a MAX30102 pulse sensor
-- Counts a rep at 85% of a calibrated range and flags the short ones
-- Compares heart rate with a target zone to coach warm-up and cardio
-
 ### [Recall — AI Study Assistant](https://github.com/aidenzhangg/recall) 
 `React` · `TypeScript` · `Java` · `Spring Boot` · `Supabase` 
 
@@ -73,5 +64,14 @@ Built a real-time computer vision system that detects food items and provides nu
 
 - Achieved **98% mAP50** on 245 labeled images at approximately **27.5 FPS**.
 - Integrated multi-object detection and text-to-speech accessibility features.
+
+### [IMU Exercise Band](https://github.com/aidenzhangg/IMU-Exercise-Strap)
+`C++` · `Arduino Uno R4` · `I2C` · `React` · `TypeScript` · `Web Serial API`
+
+A wearable band and web app that coach a full exercise session, built by a team of four for the University of Waterloo's CCCARE exercise program.
+
+- Streams joint angle and heart rate to the browser at **20 Hz** from an accelerometer and a MAX30102 pulse sensor
+- Counts a rep at 85% of a calibrated range and flags the short ones
+- Compares heart rate with a target zone to coach warm-up and cardio
 
 ---
