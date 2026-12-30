@@ -37,41 +37,37 @@ Developing autonomous drone software focused on flight safety, telemetry, and mu
 ## Projects
 
 ### [Closed-Loop DC Motor Controller](https://github.com/aidenzhangg/pico-motor-pid)
-`C` · `Raspberry Pi Pico 2` · `Pico SDK` · `PWM` · `Python` · `CMake`
+`C` · `Raspberry Pi Pico 2` · `Pico SDK` · `PWM` · `GPIO Interrupts` · `PID Control` · `Logic Analyzer` · `Python` · `CMake`
 
 Bare-metal C firmware that measures a motor's speed 1,000 times a second and adjusts its power to hold the speed you ask for. Load testing is in progress.
 
-- Built a 1 kHz PI speed controller with encoder interrupts and a 20 kHz PWM output
-- Tuned gains over 19 hardware runs, cutting settling time at 120 RPM from **0.85 s to 0.31 s** with no load
-- Measured the loop with a logic analyzer: **1.65 µs** execution time and about **0.1 µs** jitter with the motor idle
+- Built bare-metal C firmware that holds a DC motor at a set speed with a 1 kHz PI loop, encoder interrupts and 20 kHz PWM
+- Cut settling time at 120 RPM by **64%** (0.85 s to 0.31 s, no load) by tuning PI gains over 19 hardware runs
+- Measured 1 kHz loop timing with a logic analyzer: **0.1 µs** jitter and **1.65 µs** execution time with the motor idle
 - More pictures and test results on [my website](https://aidenzhang.vercel.app/#projects/closed-loop-dc-motor-controller)
 
-### [Recall — AI Study Assistant](https://github.com/aidenzhangg/recall) 
-`React` · `TypeScript` · `Java` · `Spring Boot` · `Supabase` 
+### [Recall — AI Study Assistant](https://github.com/aidenzhangg/recall)
+`Java` · `Spring Boot` · `React` · `TypeScript` · `PostgreSQL` · `pgvector` · `Supabase` · `MediaPipe`
 
 An AI-powered Chrome extension that helps students learn through personalized practice and focus monitoring.
 
-- Built a full-stack Chrome extension turning notes/PDFs into 4 question types; 96 tests (60 Node, 36 JUnit), used by 7 users
-- Orchestrated text and vision LLMs with note retrieval, 3-level hints, answer-leak checks, and a 200-request daily user cap
-- Estimated study focus by classifying 4 attention states from 478 MediaPipe landmarks with head pose and blink patterns
-
-
+- Built a full-stack Chrome extension turning notes/PDFs into 4 question types; **128 tests** (92 Node, 36 JUnit)
+- Developed hybrid RAG search with pgvector and cited sources, raising top-3 hits from **6 to 22 of 22** test questions
+- Designed 3-level LLM hints with answer-leak checks and MediaPipe webcam tracking that detects 4 attention states
 
 ### [Food Recognition & Nutritional Analysis](https://github.com/aidenzhangg/computer-vision-food-health-checker)
-`Python` · `PyTorch` · `YOLO11` · `OpenCV`
+`Python` · `PyTorch` · `YOLO11` · `OpenCV` · `NumPy` · `pandas` · `TensorFlow`
 
-Built a real-time computer vision system that detects food items and provides nutritional information.
+A real-time computer vision system that detects food items and provides nutritional information.
 
-- Achieved **98% mAP50** on 245 labeled images at approximately **27.5 FPS**.
-- Integrated multi-object detection and text-to-speech accessibility features.
+- Fine-tuned a YOLO11 model on 245 labelled images to detect 5 food types in live webcam video at **~27.5 FPS** over 900 processed frames with **98% mAP50**, replacing a TensorFlow CNN classifier with multi-item detection
+- Ran a 5-month pilot with 6 users, including a visually impaired user who used text-to-speech to hear nutrition feedback
 
 ### [IMU Exercise Band](https://github.com/aidenzhangg/IMU-Exercise-Strap)
-`C++` · `Arduino Uno R4` · `I2C` · `React` · `TypeScript` · `Web Serial API`
+`C++` · `Arduino` · `I2C` · `ADC` · `UART` · `TypeScript` · `React` · `Web Serial`
 
 A wearable band and web app that coach a full exercise session, built by a team of four for the University of Waterloo's CCCARE exercise program.
 
-- Streams joint angle and heart rate to the browser at **20 Hz** from an accelerometer and a MAX30102 pulse sensor
-- Counts a rep at 85% of a calibrated range and flags the short ones
-- Compares heart rate with a target zone to coach warm-up and cardio
+- Co-built a wearable that streams joint angle and heart rate at **20 Hz** to a React app that counts exercise reps
 
 ---
