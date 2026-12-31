@@ -31,13 +31,19 @@ Developing autonomous drone software focused on flight safety, telemetry, and mu
 
 - **[Emergency ABORT System · PR #218](https://github.com/UWARG/autonomy-monorepo/pull/218)**  
   Implemented safety-prioritized mission interruption and emergency landing through MAVROS.
+
+### University of Waterloo Formula Electric
+**Firmware Subteam** · `C` · `C++` · `CAN` · `LIN`
+
+- Designing BMU overheat protection for charging in C: 45°C cutoff, CAN watchdog, recovery for 3 fault conditions
+- Writing C++ firmware and hardware test plans for the race car's BMU LIN interface and VCU analog sensor inputs
  
 ---
 
 ## Projects
 
 ### [Closed-Loop DC Motor Controller](https://github.com/aidenzhangg/pico-motor-pid)
-`C` · `Raspberry Pi Pico 2` · `Pico SDK` · `PWM` · `GPIO Interrupts` · `PID Control` · `Logic Analyzer` · `Python` · `CMake`
+`C` · `Raspberry Pi Pico 2` · `Pico SDK` · `PWM` · `GPIO Interrupts` · `PID Control` · `Logic Analyzer` · `Python` · `CMake` · `CI/CD`
 
 Bare-metal C firmware that measures a motor's speed 1,000 times a second and adjusts its power to hold the speed you ask for. Load testing is in progress.
 
@@ -47,7 +53,7 @@ Bare-metal C firmware that measures a motor's speed 1,000 times a second and adj
 - More pictures and test results on [my website](https://aidenzhang.vercel.app/#projects/closed-loop-dc-motor-controller)
 
 ### [Recall — AI Study Assistant](https://github.com/aidenzhangg/recall)
-`Java` · `Spring Boot` · `React` · `TypeScript` · `PostgreSQL` · `pgvector` · `Supabase` · `MediaPipe`
+`Java` · `Spring Boot` · `React` · `TypeScript` · `PostgreSQL` · `pgvector` · `RAG` · `SQL` · `Supabase` · `MediaPipe`
 
 An AI-powered Chrome extension that helps students learn through personalized practice and focus monitoring.
 
@@ -68,6 +74,6 @@ A real-time computer vision system that detects food items and provides nutritio
 
 A wearable band and web app that coach a full exercise session, built by a team of four for the University of Waterloo's CCCARE exercise program.
 
-- Co-built a wearable that streams joint angle and heart rate at **20 Hz** to a React app that counts exercise reps
+- Co-built a wearable rep tracker, making the React app that counts reps from data our Arduino firmware streams at **20 Hz**
 
 ---
