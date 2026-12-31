@@ -31,12 +31,6 @@ Developing autonomous drone software focused on flight safety, telemetry, and mu
 
 - **[Emergency ABORT System · PR #218](https://github.com/UWARG/autonomy-monorepo/pull/218)**  
   Implemented safety-prioritized mission interruption and emergency landing through MAVROS.
-
-### University of Waterloo Formula Electric
-**Firmware Subteam** · `C` · `C++` · `CAN` · `LIN`
-
-- Designing BMU overheat protection for charging in C: 45°C cutoff, CAN watchdog, recovery for 3 fault conditions
-- Writing C++ firmware and hardware test plans for the race car's BMU LIN interface and VCU analog sensor inputs
  
 ---
 
